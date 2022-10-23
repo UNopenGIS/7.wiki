@@ -68,9 +68,12 @@ We introduce an effective and efficient geospatial data dissemination mechanism 
 </dd>
 <dt>key initiatives</dt>
 <dd>
-- [[Vector tile]] production from both UN and [[OpenStreetMap]] data (concordant with the [[UniteMap]].)
-- Hosting [[vector tiles]] for open-source map libraries (such as [[MapLibre GL JS]]) and [[ArcGIS]] Geoportal.
-- Develop elevation RGB raster tile ([[Elevation Tiles]])
+<ul>
+<li>[[Vector tile]] production from both UN and [[OpenStreetMap]] data (concordant with the [[UniteMap]].)</li>
+<li>Hosting [[vector tiles]] for open-source map libraries (such as [[MapLibre GL JS]]) and [[ArcGIS]] Geoportal.</li>
+<li>Develop elevation RGB raster tile ([[Terrain Tiles]]) from existing [[DEM]] and contour lines for 3D terrain maps.</li>
+<li>Continuous improvement of the data structure and map style for better operations.</li>
+</ul>
 </dd>
 <dt>key performance indicators</dt>
 <dd></dd>
