@@ -24,3 +24,6 @@ I suppose it would be by [[simplicity]].
 ![Structure of Digital Twin](https://user-images.githubusercontent.com/18297/197380671-57b2842e-36d3-4575-9c58-63501712f9c3.jpg)
 
 background image source: https://commons.wikimedia.org/wiki/File:Wing.slat.600pix.jpg
+
+## Information: the dictionary definition of 'smart'
+having or showing a quick-witted intelligence (New Oxford Americal Dictionary)
