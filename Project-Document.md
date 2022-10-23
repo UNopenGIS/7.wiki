@@ -217,17 +217,46 @@ We support educational campuses and potentially other premises through equitable
 ## Objective 5: [[3D Spatial ID]]
 <dl>
 <dt>short description<dt>
-<dd></dd>
+<dd>Develop and facilitate 3D geospatial data free flow by extending vector tiles for 3D applications</dd>
 <dt>overview</dt>
-<dd></dd>
+<dd>We provide a [[3D spatial object model]] for [[3D Spatial ID]]s. It will be available at https://github.com/spatial-id with related libraries and applications. Typical use cases include UAV flight planning and underground utility management.</dd>
 <dt>key initiatives</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>Provide [[3D spatial object model]] implementation at https://github.com/spatial-id.</li>
+<li>Promote applications of [[3D Spatial ID]]s.</li>
+<li>Ideate the use of [[3D Spatial ID]]s in the context of the [[UN Open GIS Initiative]].</li>
+<li>Explore different [[3D Spatial ID]] 'content-type' such as [[3D Tiles]] and [[COPC]].</li>
+</ul>
+</dd>
 <dt>key performance indicators</dt>
-<dd></dd>
+<dd>
+<ol>
+<li>
+Number of software implementations at https://github.com/spatial-id.
+<dl>
+<dt>target</dt>
+<dd>3 in 2023-10</dd>
+</dl>
+</li>
+<li>
+Number of [[3D Spatial ID]] applications we coordinated.
+<dl>
+<dt>target</dt>
+<dd>5 in 2023-10</dd>
+</dl>
+</li>
+</ol>
+</dd>
 <dt>owner</dt>
-<dd></dd>
+<dd>[[Takayuki]]</dd>
 <dt>participants</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>[[Geolonia]]</li>
+<li>[[Geospatial Information Authority of Japan]]</li>
+</ul>
+</dd>
 </dl>
 
 ## Objective 6: Sensor data integration
