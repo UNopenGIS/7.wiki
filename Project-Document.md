@@ -28,8 +28,8 @@ _This part is an excerpt from the [[UN Open GIS Initiative]] [[ToR]] (updated 29
 Build a global [[community]] of [[engineers]] and [[operators]] who are keeping [[web maps]] [[open]] and [[diverse]].
 
 ## DWG Leads
-- Hidenori Fujimura [@hfu](https://github.com/hfu) ([[Geospatial Information Authority of Japan]] - [[GSI]])
-- Diego Gonzalez Ferreiro [@diegonfer](https://github.com/diegonfer) ([[United Nations Global Service Centre]] - [[UNGSC]])
+- [[Hidenori]] Fujimura [@hfu](https://github.com/hfu) ([[Geospatial Information Authority of Japan]] - [[GSI]])
+- [[Diego]] Gonzalez Ferreiro [@diegonfer](https://github.com/diegonfer) ([[United Nations Global Service Centre]] - [[UNGSC]])
 
 ## Reporting
 [[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through [[monthly meetings]]. 
