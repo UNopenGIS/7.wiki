@@ -189,18 +189,21 @@ We equip [[local governments]] with modern and portable [[web map]] services. We
 </dd>
 </dl>
 
-## [Objective 4](https://github.com/unopengis/74): TODO TEMPLATE
+## [Objective 4](https://github.com/unopengis/74): [[Smart Campus]]
 <dl>
 <dt>short description<dt>
-<dd></dd>
+<dd>Demonstrate a distributed map hosting environment for equitable [[Smart Campus]] solutions</dd>
 <dt>overview</dt>
-<dd></dd>
+<dd>
+We support educational campuses and potentially other premises through equitable smart solutions. We provide a schematic and efficient geospatial data solution ([[Campus Layers]]) to various educational campuses and integrate it with [[dashboard]] feature, [[routing]] feature, and 3D capabilities.
+</dd>
 <dt>key initiatives</dt>
-<dd></dd>
+<dd>
+</dd>
 <dt>key performance indicators</dt>
 <dd></dd>
 <dt>owner</dt>
-<dd></dd>
+<dd>[[Santosh]]</dd>
 <dt>participants</dt>
 <dd></dd>
 </dl>
