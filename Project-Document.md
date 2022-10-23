@@ -31,6 +31,13 @@ Build a global [[community]] of [[engineers]] and [[operators]] who are keeping 
 - [[Hidenori]] Fujimura [@hfu](https://github.com/hfu) ([[Geospatial Information Authority of Japan]] - [[GSI]])
 - [[Diego]] Gonzalez Ferreiro [@diegonfer](https://github.com/diegonfer) ([[United Nations Global Service Centre]] - [[UNGSC]])
 
+## Objective owners
+- [[Taro]]
+- [[Hidenori]]
+- [[Taichi]]
+- [[Santosh]]
+- [[Takayuki]]
+
 ## Reporting
 [[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through [[monthly meetings]]. 
 
@@ -76,21 +83,45 @@ We introduce an effective and efficient geospatial data dissemination mechanism 
 </ul>
 </dd>
 <dt>key performance indicators</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>Regular update of the [[vector tiles]]
+<dl>
+<dt>current</dt>
+<dd>daily for mission areas, twice a week for other areas</dd>
+<dt>target</dt>
+<dd>keep regular updates</dd>
+</dl>
+</li>
+</dd>
 <dt>owner</dt>
-<dd></dd>
+<dd>[[Taro]]</dd>
 <dt>participants</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>[[United Nations Geospatial Information Section]] ([[UNGIS]])</li>
+<li>[[United Nations Global Service Centre]] ([[UNGSC]])</li>
+</ul>
+</dd>
 </dl>
 
-## Objective 2: GSI operation
+## Objective 2: [[GSI]] operation
 <dl>
 <dt>short description<dt>
-<dd></dd>
+<dd>Operationalize GSI vector tiles in distributed hosting environments</dd>
 <dt>overview</dt>
-<dd></dd>
+<dd>
+We scale out map applications by promoting vector tile hosting by different parties including private enterprises. 
+</dd>
 <dt>key initiatives</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>Officially release [[GSI topographic vector tiles]]</li>
+<li>Promote tools to replicate and host [[GSI topographic vector tiles]]</li>
+<li>Promote distributed use of [[GSI topographic vector tiles]]</li>
+<li>Promote value-added applications of [[GSI topographic vector tiles]]</li>
+</ul>
+</dd>
 <dt>key performance indicators</dt>
 <dd></dd>
 <dt>owner</dt>
