@@ -11,7 +11,7 @@ Adopt Geodata - for data
 Denshujo - for documentation
 
 ## https://github.com/spatial-id
-For [[3D Spataial ID]] - hosted by [[Takayuki]]
+For [[3D Spatial ID]] - hosted by [[Takayuki]]
 
 ## https://github.com/unopengis
 For the [[UN Open GIS Initiative]]
