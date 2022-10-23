@@ -1,0 +1,1 @@
+Taichi Furuhashi [@mapconcierge](https://github.com/mapconcierge) ([[Aoyama Gakuin University]] - [[AGU]])
