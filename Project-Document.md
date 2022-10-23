@@ -154,6 +154,73 @@ Number of operators hosting [[GSI topographic vector tiles]]
 </dd>
 </dl>
 
+## Objective 3: [[UNVT Portable]]
+<dl>
+<dt>short description<dt>
+<dd>Introduce [[UNVT Portable]] in [[local governments]]</dd>
+<dt>overview</dt>
+<dd>
+We equip [[local governments]] with modern and portable [[web map]] services. We promote [[informed decision making]] by [[local governments]], [[residents]], and [[volunteers]] especially in [[disaster response]].
+</dd>
+<dt>key initiatives</dt>
+<dd>
+<ul>
+<li>Support [[local governments]] introducing [[UNVT Portable]].</li>
+<li>Promote [[UNVT Portable]] by joining [[hackathons]] in the context of public use of [[ICT]].</li>
+</ul>
+</dd>
+<dt>key performance indicators</dt>
+<dd>
+<ol>
+<li>Number of [[local governments]] we approached</li>
+<li>Number of [[hackathons]] we participated</li>
+</ol>
+</dd>
+<dt>owner</dt>
+<dd>[[Taichi]]</dd>
+<dt>participants</dt>
+<dd>
+<ul>
+<li>[[Aoyama Gakuin University]]</li>
+<li>[[CrisisMappers Japan]]/[[DRONEBIRD]]/[[JapanFlyingLabs, NPO]]</li>
+<li>[[Tokyo Cartographic]]</li>
+<li>[[Geospatial Information Authority of Japan]]</li>
+</ul>
+</dd>
+</dl>
+
+## [Objective 4](https://github.com/unopengis/74): TODO TEMPLATE
+<dl>
+<dt>short description<dt>
+<dd></dd>
+<dt>overview</dt>
+<dd></dd>
+<dt>key initiatives</dt>
+<dd></dd>
+<dt>key performance indicators</dt>
+<dd></dd>
+<dt>owner</dt>
+<dd></dd>
+<dt>participants</dt>
+<dd></dd>
+</dl>
+
+## Objective 5: TODO TEMPLATE
+<dl>
+<dt>short description<dt>
+<dd></dd>
+<dt>overview</dt>
+<dd></dd>
+<dt>key initiatives</dt>
+<dd></dd>
+<dt>key performance indicators</dt>
+<dd></dd>
+<dt>owner</dt>
+<dd></dd>
+<dt>participants</dt>
+<dd></dd>
+</dl>
+
 ## Objective 6: Sensor data integration
 <dl>
 <dt>short description<dt>
