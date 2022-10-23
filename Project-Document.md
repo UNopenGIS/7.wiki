@@ -55,7 +55,7 @@ We support participants:
 1. to have fun. 
 1. to introduce new ideas.
 1. to help each other.
-1. to handle images, raster data, point clouds, and 3D city models, too.
+1. to handle images, raster data, [[point clouds]], and [[3D city models]], too.
 
 # [[References]]
 # [[ChangeLog]]
