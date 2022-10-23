@@ -67,7 +67,11 @@ We support participants:
 We introduce an effective and efficient geospatial data dissemination mechanism for the [[UN field missions]] and the [[UN Secretariat]]. It will be cost-saving for [[the Organization]]. 
 </dd>
 <dt>key initiatives</dt>
-<dd></dd>
+<dd>
+- [[Vector tile]] production from both UN and [[OpenStreetMap]] data (concordant with the [[UniteMap]].)
+- Hosting [[vector tiles]] for open-source map libraries (such as [[MapLibre GL JS]]) and [[ArcGIS]] Geoportal.
+- Develop elevation RGB raster tile ([[Elevation Tiles]])
+</dd>
 <dt>key performance indicators</dt>
 <dd></dd>
 <dt>owner</dt>
