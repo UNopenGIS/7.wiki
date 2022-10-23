@@ -65,6 +65,9 @@ We support participants:
 1. to handle images, raster data ([[terrain tiles]]), [[point clouds]], and [[3D city models]], too.
 
 # Objectives
+
+![Objectives](https://user-images.githubusercontent.com/18297/197392454-77fcafa6-8251-40e8-9478-a374f1b03183.jpg)
+
 ## Objective 1: UN operation
 <dl>
 <dt>short description<dt>
