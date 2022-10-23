@@ -23,15 +23,15 @@ _This part is an excerpt from the [[UN Open GIS Initiative]] [[ToR]] (updated 29
 <dd>any [[Member State]] or organization who agrees with the strategy manifesto of the [[UN Open GIS Initiative]] and participates in the [[UN Open GIS Initiative]] actively. The observer membership shall be granted by the [[Strategic Board]].</dd>
 </dl>
 
+# [[DWG7]] Structure
 # Mission
 Build a global [[community]] of [[engineers]] and [[operators]] who are keeping [[web maps]] [[open]] and [[diverse]].
 
-# Reporting
-[[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]].
-
-# [[DWG7]] Structure
 ## DWG Leads
 - Hidenori Fujimura [@hfu](https://github.com/hfu) ([[Geospatial Information Authority of Japan]] - [[GSI]])
 - Diego Gonzalez Ferreiro [@diegonfer](https://github.com/diegonfer) ([[United Nations Global Service Centre]] - [[UNGSC]])
+
+# Reporting
+[[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through monthly meetings. 
 
 # [[ChangeLog]]
