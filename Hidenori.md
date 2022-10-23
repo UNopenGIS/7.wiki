@@ -1,0 +1,1 @@
+Hidenori Fujimura [@hfu](https://github.com/hfu) ([[Geospatial Information Authority of Japan]] - [[GSI]])
