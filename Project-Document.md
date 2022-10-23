@@ -9,7 +9,7 @@
 ## [[UN Open GIS Strategy Manifesto]]
 _This part is an excerpt from the [[UN Open GIS Initiative]] document._
 
-The [[[UN Open GIS Initiative]] is to identify and develop an Open Source GIS bundle that **meets the requirement of UN operations**, taking full advantage of the expertise of mission partners (Member States, technology contributing countries, international organizations, academia, NGO's, and the private sector).
+The [[UN Open GIS Initiative]] is to identify and develop an Open Source GIS bundle that **meets the requirement of UN operations**, taking full advantage of the expertise of mission partners (Member States, technology contributing countries, international organizations, academia, NGO's, and the private sector).
 
 The strategic approach shall be developed with best and shared principles, standards, and ownership, in a prioritized manner that addresses capability gaps and needs without duplicating the efforts of other [[Member States]] or entities. The [[UN Open GIS Initiative]] strategy shall collaboratively and cooperatively develop, validate, assess, migrate, and implement sound technical capabilities with all the appropriate [[documentation]] and [[training]] that in the end provides a **united effort to improve the effectiveness and efficiency of utilizing [[Open Source]] [[GIS]] around the world**.
 
