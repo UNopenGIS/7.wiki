@@ -17,3 +17,10 @@ Because 'fast' is a part of 'smart', we eliminated 'fast' and decided to use 'Sm
 
 ## Brainstorming: how can we achieve Smart Maps?
 I suppose it would be by [[simplicity]]. 
+
+## Brainstorming: Structure of Digital Twin
+[[Point Clouds]] and [[3D City Models]] are large-scale data, useful only when we 'zoom-in'. 
+
+![Structure of Digital Twin](https://user-images.githubusercontent.com/18297/197380671-57b2842e-36d3-4575-9c58-63501712f9c3.jpg)
+
+background image source: https://commons.wikimedia.org/wiki/File:Wing.slat.600pix.jpg
