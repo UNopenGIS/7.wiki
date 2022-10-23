@@ -1,6 +1,6 @@
 # Background
 ## Who we are and what are our challenges
-**Sharing authoritative and reliable geospatial information** has been an important issue for decades or nearly a century inside and outside the United Nations. [[United Nations Geospatial]] has been collaborating with country-led projects like [[International Map of the World]] ([[IMW]]) project and [[Global Mapping]] ([[GM]]) project in spite of technological challenges regarding possible political concerns involved. 
+**Sharing authoritative and reliable geospatial information** has been an important issue for decades or nearly a century inside and outside the United Nations. [[United Nations Geospatial]] has been collaborating with country-led projects like [[International Map of the World]] ([[IMW]]) project and [[Global Mapping]] ([[GM]]) project in spite of technological challenges regarding possible [[political concerns]] involved. 
 
 **Vector Tile (VT) technology** is a key technology for [[Smart Maps]] that enables **full data ownership and control** by data providers with reasonable cost-sharing arrangements, which is a technological solution reducing possible political concerns. **[[United Nations Vector Tile Toolkit]] ([[UNVT]])** was established in 2018 as a successor of the [[GM]] project with an **unchanging ideal of sharing authoritative and reliable geospatial information** for [[Sustainable Development]], and with a new important objective to meet the requirements of [[UN operations]]. 
 
