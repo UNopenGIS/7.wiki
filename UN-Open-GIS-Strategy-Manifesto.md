@@ -1,0 +1,1 @@
+UN Open GIS Strategy Manifesto is available from http://unopengis.org/sboard/download.php?id=resources03&no=9&gubun=1 as a part of [[UN Open GIS Initiative]] ToR. 
