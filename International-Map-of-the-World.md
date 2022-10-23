@@ -1,1 +1,6 @@
 See: https://en.wikipedia.org/wiki/International_Map_of_the_World
+
+According to Wikipedia: 
+> The International Map of the World or IMW (also called the Millionth Map of the World, after its [scale](https://en.wikipedia.org/wiki/Map_scale) of 1:1 000 000) was a project to create a complete [map of the world](https://en.wikipedia.org/wiki/World_map) according to internationally agreed standards. It was first proposed by the German [geographer](https://en.wikipedia.org/wiki/Geographer) [Albrecht Penck](https://en.wikipedia.org/wiki/Albrecht_Penck) in 1891.
+
+> The Central Bureau of the Map of the World was established in London. After the [Second World War](https://en.wikipedia.org/wiki/Second_World_War), [UNESCO](https://en.wikipedia.org/wiki/UNESCO) took over the project. By 1953, 400 sheets had been produced. The completed sheets became outdated before the project had produced a full set of maps, and by the 1960s was being dismissed as being of no practical use. The project was no longer monitored by the 1990s.
