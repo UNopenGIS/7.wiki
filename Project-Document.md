@@ -84,7 +84,7 @@ We introduce an effective and efficient geospatial data dissemination mechanism 
 </dd>
 <dt>key performance indicators</dt>
 <dd>
-<ul>
+<ol>
 <li>Regular update of the [[vector tiles]]
 <dl>
 <dt>current</dt>
@@ -93,6 +93,7 @@ We introduce an effective and efficient geospatial data dissemination mechanism 
 <dd>keep regular updates</dd>
 </dl>
 </li>
+</ol>
 </dd>
 <dt>owner</dt>
 <dd>[[Taro]]</dd>
