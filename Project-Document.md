@@ -205,7 +205,13 @@ We support educational campuses and potentially other premises through equitable
 <dt>owner</dt>
 <dd>[[Santosh]]</dd>
 <dt>participants</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>[[Nascent Infotechnologies Pvt. Ltd.]] - [[Santosh]]</li>
+<li>[[Aoyama Gakuin University]] - [[Taichi]]</li>
+<li>[[Geospatial Information Authority of Japan]] - [[Hidenori]]</li>
+</ul>
+</dd>
 </dl>
 
 ## Objective 5: TODO TEMPLATE
