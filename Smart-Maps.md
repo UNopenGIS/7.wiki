@@ -11,5 +11,9 @@ Because 'fast' is a part of 'smart', we eliminated 'fast' and decided to use 'Sm
 ## Brainstorming: what kind of data are we handling?
 - Vector Tiles
 - Terrain Tiles
-- Point Clouds - sometimes we use [[COPC]].
-- 3D City Models
+- [[Point Clouds]] - sometimes we use [[COPC]].
+- [[3D City Models]]
+- [[FlatGeobuf]] - for small vector data.
+
+## Brainstorming: how can we achieve Smart Maps?
+I suppose it would be by [[simplicity]]. 
