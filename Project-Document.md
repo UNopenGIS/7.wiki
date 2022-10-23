@@ -44,7 +44,7 @@ Build a global [[community]] of [[engineers]] and [[operators]] who are keeping 
 ## How we operate
 We consider [[DWG7]] as a [[community]] and take a federated approach; participants bring their high-level objectives with clearly defined owners and success criteria to get all the [[DWG]] members on the same page. Participants will get opportunities to share their progress within [[DWG]] and also to the [[UN Open GIS Initiative]] through its [[monthly meetings]].
 
-## Community promise
+## Community promises
 1. We treat people as equals. Everyone is welcome.
 1. We prefer open collaboration.
 1. Contributions are esteemed by their merit.
@@ -52,7 +52,7 @@ We consider [[DWG7]] as a [[community]] and take a federated approach; participa
 1. We criticize ideas, not people.
 1. We believe in [[fail forward]] to learn and improve.
 
-### Ground rule
+### Ground rules as a part of community promises
 1. We move by [[empathy]] and [[trust]], not by requests.
 1. It is OK to use a local language. It is nice to use a common language. 
 
