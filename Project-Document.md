@@ -61,9 +61,11 @@ We support participants:
 ## Objective 1: UN operation
 <dl>
 <dt>short description<dt>
-<dd></dd>
+<dd>Operationalize [[vector tiles]] in the UN</dd>
 <dt>overview</dt>
-<dd></dd>
+<dd>
+We introduce an effective and efficient geospatial data dissemination mechanism for the [[UN field missions]] and the [[UN Secretariat]]. It will be cost-saving for [[the Organization]]. 
+</dd>
 <dt>key initiatives</dt>
 <dd></dd>
 <dt>key performance indicators</dt>
