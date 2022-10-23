@@ -15,3 +15,6 @@ For [[3D Spatial ID]] - hosted by [[Takayuki]]
 
 ## https://github.com/unopengis
 For the [[UN Open GIS Initiative]]
+
+## https://github.com/ggim-exercise
+UN-GGIM WG-Disasters Task Group B. [[UNVT]] was used in some repositories. 
