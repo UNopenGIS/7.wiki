@@ -57,5 +57,70 @@ We support participants:
 1. to help each other.
 1. to handle images, raster data, [[point clouds]], and [[3D city models]], too.
 
+# Objectives
+## Objective 1: UN operation
+<dl>
+<dt>short description<dt>
+<dd></dd>
+<dt>overview</dt>
+<dd></dd>
+<dt>key initiatives</dt>
+<dd></dd>
+<dt>key performance indicators</dt>
+<dd></dd>
+<dt>owner</dt>
+<dd></dd>
+<dt>participants</dt>
+<dd></dd>
+</dl>
+
+## Objective 2: GSI operation
+<dl>
+<dt>short description<dt>
+<dd></dd>
+<dt>overview</dt>
+<dd></dd>
+<dt>key initiatives</dt>
+<dd></dd>
+<dt>key performance indicators</dt>
+<dd></dd>
+<dt>owner</dt>
+<dd></dd>
+<dt>participants</dt>
+<dd></dd>
+</dl>
+
+## Objective 6: Sensor data integration
+<dl>
+<dt>short description<dt>
+<dd>Integrate sensor data</dd>
+<dt>overview</dt>
+<dd>TBD</dd>
+<dt>key initiatives</dt>
+<dd>TBD</dd>
+<dt>key performance indicators</dt>
+<dd>TBD</dd>
+<dt>owner</dt>
+<dd>[[Hidenori]]</dd>
+<dt>participants</dt>
+<dd>TBD</dd>
+</dl>
+
+## Objective n: TODO TEMPLATE
+<dl>
+<dt>short description<dt>
+<dd></dd>
+<dt>overview</dt>
+<dd></dd>
+<dt>key initiatives</dt>
+<dd></dd>
+<dt>key performance indicators</dt>
+<dd></dd>
+<dt>owner</dt>
+<dd></dd>
+<dt>participants</dt>
+<dd></dd>
+</dl>
+
 # [[References]]
 # [[ChangeLog]]
