@@ -24,14 +24,33 @@ _This part is an excerpt from the [[UN Open GIS Initiative]] [[ToR]] (updated 29
 </dl>
 
 # [[DWG7]] Structure
-# Mission
+## Mission
 Build a global [[community]] of [[engineers]] and [[operators]] who are keeping [[web maps]] [[open]] and [[diverse]].
 
 ## DWG Leads
 - Hidenori Fujimura [@hfu](https://github.com/hfu) ([[Geospatial Information Authority of Japan]] - [[GSI]])
 - Diego Gonzalez Ferreiro [@diegonfer](https://github.com/diegonfer) ([[United Nations Global Service Centre]] - [[UNGSC]])
 
-# Reporting
-[[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through monthly meetings. 
+## Reporting
+[[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through [[monthly meetings]]. 
 
+## How we operate
+We consider [[DWG7]] as a [[community]] and take a federated approach; participants bring their high-level objectives with clearly defined owners and success criteria to get all the [[DWG]] members on the same page. Participants will get opportunities to share their progress within [[DWG]] and also to the [[UN Open GIS Initiative]] through its [[monthly meetings]].
+
+## Community promise
+1. We treat people as equals. Everyone is welcome.
+1. We prefer open collaboration.
+1. Contributions are esteemed by their merit.
+1. We respect [[data producers]].
+1. We move by [[empathy]] and [[trust]], not by requests.
+1. We criticize ideas, not people.
+1. We believe in [[fail forward]] to learn and improve.
+
+## Community value statement
+We support participants: 
+
+1. to design, produce, style, host, and optimize [[vector tiles]].
+2. to cope with [[resource-limited environments]].
+
+# [[References]]
 # [[ChangeLog]]
