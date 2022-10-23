@@ -1,0 +1,1 @@
+[[Domain Working Group]] 7 is our group in the [[UN Open GIS Initiative]].
