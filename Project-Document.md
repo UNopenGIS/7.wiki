@@ -49,9 +49,12 @@ We consider [[DWG7]] as a [[community]] and take a federated approach; participa
 1. We prefer open collaboration.
 1. Contributions are esteemed by their merit.
 1. We respect [[data producers]].
-1. We move by [[empathy]] and [[trust]], not by requests.
 1. We criticize ideas, not people.
 1. We believe in [[fail forward]] to learn and improve.
+
+### Ground rule
+1. We move by [[empathy]] and [[trust]], not by requests.
+1. It is OK to use a local language. It is nice to use a common language. 
 
 ## Community value statement
 We support participants: 
