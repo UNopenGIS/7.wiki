@@ -7,3 +7,6 @@ ChangeLog of this Document
 
 ### [2022-09-28]
 - Draft page created.
+
+### [2018]
+- [[United Nations Vector Tile Toolkit]] was established as a part of [[UN Open GIS Initiative]] WG4: data collection
