@@ -9,8 +9,8 @@ When we create [[DWG7]], we needed to describe our projects from users' perspect
 Because 'fast' is a part of 'smart', we eliminated 'fast' and decided to use 'Smart Maps' to describe our [[DWG]].
 
 ## Brainstorming: what kind of data are we handling?
-- Vector Tiles
-- Terrain Tiles
+- [[Vector Tiles]]
+- [[Terrain Tiles]]
 - [[Point Clouds]] - sometimes we use [[COPC]].
 - [[3D City Models]]
 - [[FlatGeobuf]] - for small vector data.
