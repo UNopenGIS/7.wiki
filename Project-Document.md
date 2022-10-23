@@ -124,11 +124,34 @@ We scale out map applications by promoting vector tile hosting by different part
 </ul>
 </dd>
 <dt>key performance indicators</dt>
-<dd></dd>
+<dd>
+<ol>
+<li>
+Number of tiles monthly sent from [[GSI]] server [tiles/month]
+<dl>
+<dt>current</dt>
+<dd>6 billion tiles/month</dd>
+<dt>target</dt>
+<dd>0% increase from 6 billion tiles/month in 2023-10</dd>
+</dl>
+</li>
+<li>
+Number of operators hosting [[GSI topographic vector tiles]]
+<dl>
+<dt>target</dt>
+<dd>+3 in 2023-10</dd>
+</dl>
+</li>
+<ol>
+</dd>
 <dt>owner</dt>
-<dd></dd>
+<dd>[[Hidenori]]</dd>
 <dt>participants</dt>
-<dd></dd>
+<dd>
+<ul>
+<li>[[Geospatial Information Authority of Japan]]</li>
+</ul>
+</dd>
 </dl>
 
 ## Objective 6: Sensor data integration
