@@ -50,7 +50,12 @@ We consider [[DWG7]] as a [[community]] and take a federated approach; participa
 We support participants: 
 
 1. to design, produce, style, host, and optimize [[vector tiles]].
-2. to cope with [[resource-limited environments]].
+1. to cope with [[resource-limited environments]].
+1. to learn about [[use cases]].
+1. to have fun. 
+1. to introduce new ideas.
+1. to help each other.
+1. to handle images, raster data, point clouds, and 3D city models, too.
 
 # [[References]]
 # [[ChangeLog]]
