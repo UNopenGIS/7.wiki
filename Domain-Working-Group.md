@@ -1,0 +1,1 @@
+[[UN Open GIS Initiative]] has six active Domain Working Groups now. 
