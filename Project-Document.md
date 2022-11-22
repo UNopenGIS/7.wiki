@@ -266,36 +266,50 @@ Number of [[3D Spatial ID]] applications we coordinated.
 </dl>
 
 ## Objective 6: Sensor data integration
-<dl>
-<dt>short description<dt>
-<dd>Integrate sensor data</dd>
-<dt>overview</dt>
-<dd>TBD</dd>
-<dt>key initiatives</dt>
-<dd>TBD</dd>
-<dt>key performance indicators</dt>
-<dd>TBD</dd>
-<dt>owner</dt>
-<dd>[[Hidenori]]</dd>
-<dt>participants</dt>
-<dd>TBD</dd>
-</dl>
+### short description
+Integrate sensor data
+### overview
+TBD
+### key initiatives
+TBD
+### key performance indicators
+TBD
+### owner
+[[Hidenori]]
+### participants
+TBD
+
+## Objective 7: Core
+### short description
+Support all other objectives through understanding and utilizing the OSS and Open Data that is essential to Smart Maps.
+### overview
+We understand and contribute to a number of OSS and Open Data that are essential to Smart Maps. We will research and prepare OSS and Open Data for other objectives to take advantage of. These OSS and Open Data may be held by several disparate organizations or individuals, but we understand and coordinate their interests. Depending on the situation, we may develop new OSS ourselves.
+### key initiatives
+- **Understand** and **document** how important each OSS and Open Data is to Smart Maps, including how to utilize it
+- **Package** OSS and Open Data for ready-to-use
+- **Contribute** to relevant OSS and Open Data
+### key performance indicators
+- Number of OSS and Open Data we utilized
+- Number of OSS and Open Data we contributed
+### owner
+- Taro Matsuzawa (@smellman)
+### participants
+- Yui Matsumura (@yuiseki)
+- Taro Ubukawa (@ubukawa)
+- Hidenori Fujimura (@hfu)
 
 ## Objective n: TODO TEMPLATE
-<dl>
-<dt>short description<dt>
-<dd></dd>
-<dt>overview</dt>
-<dd></dd>
-<dt>key initiatives</dt>
-<dd></dd>
-<dt>key performance indicators</dt>
-<dd></dd>
-<dt>owner</dt>
-<dd></dd>
-<dt>participants</dt>
-<dd></dd>
-</dl>
+### short description
+
+### overview
+
+### key initiatives
+
+### key performance indicators
+
+### owner
+
+### participants
 
 # [[Related GitHub organizations]]
 # [[References]]
