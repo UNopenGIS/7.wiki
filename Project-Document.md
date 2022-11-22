@@ -32,11 +32,12 @@ Build a global [[community]] of [[engineers]] and [[operators]] who are keeping 
 - [[Diego]] Gonzalez Ferreiro [@diegonfer](https://github.com/diegonfer) ([[United Nations Global Service Centre]] - [[UNGSC]])
 
 ## Objective owners
-- [[Taro]]
+- [[Taro U]]
 - [[Hidenori]]
 - [[Taichi]]
 - [[Santosh]]
 - [[Takayuki]]
+- [[Taro M]]
 
 ## Reporting
 [[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through [[monthly meetings]]. 
@@ -72,198 +73,111 @@ We support participants:
 ![Objectives](https://user-images.githubusercontent.com/18297/197392454-77fcafa6-8251-40e8-9478-a374f1b03183.jpg)
 
 ## Objective 1: UN operation
-<dl>
-<dt>short description<dt>
-<dd>Operationalize [[vector tiles]] in the UN</dd>
-<dt>overview</dt>
-<dd>
+### short description
+Operationalize [[vector tiles]] in the UN
+### overview
 We introduce an effective and efficient geospatial data dissemination mechanism for the [[UN field missions]] and the [[UN Secretariat]]. It will be cost-saving for [[the Organization]]. 
-</dd>
-<dt>key initiatives</dt>
-<dd>
-<ul>
-<li>[[Vector tile]] production from both UN and [[OpenStreetMap]] data (concordant with the [[UniteMap]].)</li>
-<li>Hosting [[vector tiles]] for open-source map libraries (such as [[MapLibre GL JS]]) and [[ArcGIS]] Geoportal.</li>
-<li>Develop elevation RGB raster tile ([[Terrain Tiles]]) from existing [[DEM]] and contour lines for 3D terrain maps.</li>
-<li>Continuous improvement of the data structure and map style for better operations.</li>
-</ul>
-</dd>
-<dt>key performance indicators</dt>
-<dd>
-<ol>
-<li>Regular update of the [[vector tiles]]
-<dl>
-<dt>current</dt>
-<dd>daily for mission areas, twice a week for other areas</dd>
-<dt>target</dt>
-<dd>keep regular updates</dd>
-</dl>
-</li>
-</ol>
-</dd>
-<dt>owner</dt>
-<dd>[[Taro]]</dd>
-<dt>participants</dt>
-<dd>
-<ul>
-<li>[[United Nations Geospatial Information Section]] ([[UNGIS]])</li>
-<li>[[United Nations Global Service Centre]] ([[UNGSC]])</li>
-</ul>
-</dd>
-</dl>
+### key initiatives
+- [[Vector tile]] production from both UN and [[OpenStreetMap]] data (concordant with the [[UniteMap]].)
+- Hosting [[vector tiles]] for open-source map libraries (such as [[MapLibre GL JS]]) and [[ArcGIS]] Geoportal.
+- Develop elevation RGB raster tile ([[Terrain Tiles]]) from existing [[DEM]] and contour lines for 3D terrain maps.
+- Continuous improvement of the data structure and map style for better operations.
+### key performance indicators
+#### Regular update of the [[vector tiles]]
+##### current
+daily for mission areas, twice a week for other areas
+##### target
+keep regular updates
+
+### owner
+[[Taro U]]
+### participants
+- [[United Nations Geospatial Information Section]] ([[UNGIS]])
+- [[United Nations Global Service Centre]] ([[UNGSC]])
 
 ## Objective 2: [[GSI]] operation
-<dl>
-<dt>short description<dt>
-<dd>Operationalize GSI vector tiles in distributed hosting environments</dd>
-<dt>overview</dt>
-<dd>
+### short description
+Operationalize GSI vector tiles in distributed hosting environments
+### overview
 We scale out map applications by promoting vector tile hosting by different parties including private enterprises. 
-</dd>
-<dt>key initiatives</dt>
-<dd>
-<ul>
-<li>Officially release [[GSI topographic vector tiles]]</li>
-<li>Promote tools to replicate and host [[GSI topographic vector tiles]]</li>
-<li>Promote distributed use of [[GSI topographic vector tiles]]</li>
-<li>Promote value-added applications of [[GSI topographic vector tiles]]</li>
-</ul>
-</dd>
-<dt>key performance indicators</dt>
-<dd>
-<ol>
-<li>
-Number of tiles monthly sent from [[GSI]] server [tiles/month]
-<dl>
-<dt>current</dt>
-<dd>6 billion tiles/month</dd>
-<dt>target</dt>
-<dd>0% increase from 6 billion tiles/month in 2023-10</dd>
-</dl>
-</li>
-<li>
-Number of operators hosting [[GSI topographic vector tiles]]
-<dl>
-<dt>target</dt>
-<dd>+3 in 2023-10</dd>
-</dl>
-</li>
-<ol>
-</dd>
-<dt>owner</dt>
-<dd>[[Hidenori]]</dd>
-<dt>participants</dt>
-<dd>
-<ul>
-<li>[[Geospatial Information Authority of Japan]]</li>
-</ul>
-</dd>
-</dl>
+### key initiatives
+- Officially release [[GSI topographic vector tiles]]
+- Promote tools to replicate and host [[GSI topographic vector tiles]]
+- Promote distributed use of [[GSI topographic vector tiles]]
+- Promote value-added applications of [[GSI topographic vector tiles]]
+### key performance indicators
+#### Number of tiles monthly sent from [[GSI]] server [tiles/month]
+##### current
+6 billion tiles/month
+##### target
+0% increase from 6 billion tiles/month in 2023-10
+#### Number of operators hosting [[GSI topographic vector tiles]]
+##### target
++3 in 2023-10
+### owner
+[[Hidenori]]
+### participants
+- [[Geospatial Information Authority of Japan]]
 
 ## Objective 3: [[UNVT Portable]]
-<dl>
-<dt>short description<dt>
-<dd>Introduce [[UNVT Portable]] in [[local governments]]</dd>
-<dt>overview</dt>
-<dd>
+### short description
+Introduce [[UNVT Portable]] in [[local governments]]
+### overview
 We equip [[local governments]] with modern and portable [[web map]] services. We promote [[informed decision making]] by [[local governments]], [[residents]], and [[volunteers]] especially in [[disaster response]].
-</dd>
-<dt>key initiatives</dt>
-<dd>
-<ul>
-<li>Support [[local governments]] introducing [[UNVT Portable]].</li>
-<li>Promote [[UNVT Portable]] by joining [[hackathons]] in the context of public use of [[ICT]].</li>
-</ul>
-</dd>
-<dt>key performance indicators</dt>
-<dd>
-<ol>
-<li>Number of [[local governments]] we approached</li>
-<li>Number of [[hackathons]] we participated</li>
-</ol>
-</dd>
-<dt>owner</dt>
-<dd>[[Taichi]]</dd>
-<dt>participants</dt>
-<dd>
-<ul>
-<li>[[Aoyama Gakuin University]]</li>
-<li>[[CrisisMappers Japan]]/[[DRONEBIRD]]/[[JapanFlyingLabs, NPO]]</li>
-<li>[[Tokyo Cartographic]]</li>
-<li>[[Geospatial Information Authority of Japan]]</li>
-</ul>
-</dd>
-</dl>
+### key initiatives
+- Support [[local governments]] introducing [[UNVT Portable]].
+- Promote [[UNVT Portable]] by joining [[hackathons]] in the context of public use of [[ICT]].
+### key performance indicators
+- Number of [[local governments]] we approached
+- Number of [[hackathons]] we participated
+### owner
+[[Taichi]]
+### participants
+- [[Aoyama Gakuin University]]
+- [[CrisisMappers Japan]]/[[DRONEBIRD]]/[[JapanFlyingLabs, NPO]]
+- [[Tokyo Cartographic]]
+- [[Geospatial Information Authority of Japan]]
 
 ## [Objective 4](https://github.com/unopengis/74): [[Smart Campus]]
-<dl>
-<dt>short description<dt>
-<dd>Demonstrate a distributed map hosting environment for equitable [[Smart Campus]] solutions</dd>
-<dt>overview</dt>
-<dd>
+### short description
+Demonstrate a distributed map hosting environment for equitable [[Smart Campus]] solutions
+### overview
 We support educational campuses and potentially other premises through equitable smart solutions. We provide a schematic and efficient geospatial data solution ([[Campus Layers]]) to various educational campuses and integrate it with [[dashboard]] feature, [[routing]] feature, and 3D capabilities.
-</dd>
-<dt>key initiatives</dt>
-<dd>
-</dd>
-<dt>key performance indicators</dt>
-<dd></dd>
-<dt>owner</dt>
-<dd>[[Santosh]]</dd>
-<dt>participants</dt>
-<dd>
-<ul>
-<li>[[Nascent Infotechnologies Pvt. Ltd.]] - [[Santosh]]</li>
-<li>[[Aoyama Gakuin University]] - [[Taichi]]</li>
-<li>[[Geospatial Information Authority of Japan]] - [[Hidenori]]</li>
-</ul>
-</dd>
-</dl>
+### key initiatives
+
+### key performance indicators
+
+### owner
+[[Santosh]]
+
+### participants
+- [Nascent Infotechnologies Pvt. Ltd.]] - [[Santosh]]
+- [[Aoyama Gakuin University]] - [[Taichi]]
+- [[Geospatial Information Authority of Japan]] - [[Hidenori]]
 
 ## Objective 5: [[3D Spatial ID]]
-<dl>
-<dt>short description<dt>
-<dd>Develop and facilitate 3D geospatial data free flow by extending vector tiles for 3D applications</dd>
-<dt>overview</dt>
-<dd>We provide a [[3D spatial object model]] for [[3D Spatial ID]]s. It will be available at https://github.com/spatial-id with related libraries and applications. Typical use cases include UAV flight planning and underground utility management.</dd>
-<dt>key initiatives</dt>
-<dd>
-<ul>
-<li>Provide [[3D spatial object model]] implementation at https://github.com/spatial-id.</li>
-<li>Promote applications of [[3D Spatial ID]]s.</li>
-<li>Ideate the use of [[3D Spatial ID]]s in the context of the [[UN Open GIS Initiative]].</li>
-<li>Explore different [[3D Spatial ID]] 'content-type' such as [[3D Tiles]] and [[COPC]].</li>
-</ul>
-</dd>
-<dt>key performance indicators</dt>
-<dd>
-<ol>
-<li>
-Number of software implementations at https://github.com/spatial-id.
-<dl>
-<dt>target</dt>
-<dd>3 in 2023-10</dd>
-</dl>
-</li>
-<li>
-Number of [[3D Spatial ID]] applications we coordinated.
-<dl>
-<dt>target</dt>
-<dd>5 in 2023-10</dd>
-</dl>
-</li>
-</ol>
-</dd>
-<dt>owner</dt>
-<dd>[[Takayuki]]</dd>
-<dt>participants</dt>
-<dd>
-<ul>
-<li>[[Geolonia]]</li>
-<li>[[Geospatial Information Authority of Japan]]</li>
-</ul>
-</dd>
-</dl>
+### short description
+Develop and facilitate 3D geospatial data free flow by extending vector tiles for 3D applications
+### overview
+We provide a [[3D spatial object model]] for [[3D Spatial ID]]s. It will be available at https://github.com/spatial-id with related libraries and applications. Typical use cases include UAV flight planning and underground utility management.
+### key initiatives
+- Provide [[3D spatial object model]] implementation at https://github.com/spatial-id.
+- Promote applications of [[3D Spatial ID]]s.
+- Ideate the use of [[3D Spatial ID]]s in the context of the [[UN Open GIS Initiative]].
+- Explore different [[3D Spatial ID]] 'content-type' such as [[3D Tiles]] and [[COPC]].
+
+### key performance indicators
+#### Number of software implementations at https://github.com/spatial-id
+##### target
+3 in 2023-10
+#### Number of [[3D Spatial ID]] applications we coordinated
+##### target
+5 in 2023-10
+### owner
+- [[Takayuki]]
+### participants
+- [[Geolonia]]
+- [[Geospatial Information Authority of Japan]]
 
 ## Objective 6: Sensor data integration
 ### short description
