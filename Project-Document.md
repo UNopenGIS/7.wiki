@@ -70,7 +70,7 @@ We support participants:
 
 # Objectives
 
-![Objectives](https://user-images.githubusercontent.com/18297/197392454-77fcafa6-8251-40e8-9478-a374f1b03183.jpg)
+![Objectives](https://user-images.githubusercontent.com/18297/203435644-d5d373bc-d1c1-4a62-aebc-dab8ce1e053b.jpg)
 
 ## Objective 1: UN operation
 ### short description
