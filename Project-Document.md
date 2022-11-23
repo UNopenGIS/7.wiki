@@ -4,7 +4,7 @@
 
 **Vector Tile (VT) technology** is a key technology for [[Smart Maps]] that enables **full data ownership and control** by data providers with reasonable cost-sharing arrangements, which is a technological solution reducing possible political concerns. **[[United Nations Vector Tile Toolkit]] ([[UNVT]])** was established in 2018 as a successor of the [[GM]] project with an **unchanging ideal of sharing authoritative and reliable geospatial information** for [[Sustainable Development]], and with a new important objective to meet the requirements of [[UN operations]]. 
 
-[[DWG7]] is a [[UN Open GIS Initiative]] [[Domain Working Group]] built on top of the [[UNVT]] project and is going beyond. Participated by partners from not only Member State governments and International Organizations but also the private sector and academia, Domain Working Group ([[DWG]]) 7 is **building a global community of engineers and operators who are keeping web maps open and diverse**. [[DWG7]] is contributing to **informed decision making** by providing **fast and smart maps** based on **modern web technologies**. 
+[[DWG7]] is a [[UN Open GIS Initiative]] [[Domain Working Group]] built on top of the [[UNVT]] project and is going beyond. Participated by partners from not only Member State governments and International Organizations but also the private sector and academia, Domain Working Group ([[DWG]]) 7 is **building an open global practice community of engineers and operators who are keeping web maps open and diverse**. [[DWG7]] is contributing to **informed decision making** by providing **fast and smart maps** based on **modern web technologies**. 
 
 ## [[UN Open GIS Strategy Manifesto]]
 _This part is an excerpt from the [[UN Open GIS Initiative]] document._
@@ -43,7 +43,7 @@ Build a global [[community]] of [[engineers]] and [[operators]] who are keeping 
 [[DWG7]] shall be reporting to the [[Co-Chairs]] and the [[Strategic Board]] of the [[UN Open GIS Initiative]]. In practice, [[DWG7]] is reporting to the [[UN Open GIS Initiative]] through [[monthly meetings]]. 
 
 ## How we operate
-We consider [[DWG7]] as a [[community]] and take a federated approach; participants bring their high-level objectives with clearly defined owners and success criteria to get all the [[DWG]] members on the same page. Participants will get opportunities to share their progress within [[DWG]] and also to the [[UN Open GIS Initiative]] through its [[monthly meetings]].
+We consider [[DWG7]] as an open global practice [[community]] and take a federated approach; participants bring their high-level objectives with clearly defined owners and success criteria to get all the [[DWG]] members on the same page. Participants will get opportunities to share their progress within [[DWG]] and also to the [[UN Open GIS Initiative]] through its [[monthly meetings]].
 
 ## Community promises
 1. We treat people as equals. Everyone is welcome.
