@@ -11,5 +11,8 @@ ChangeLog of this Document
 ### [2022-09-28]
 - Draft page created.
 
+### [2022-08-23]
+- UN Open GIS Conference in Firenze, Italy.
+
 ### [2018]
 - [[United Nations Vector Tile Toolkit]] was established as a part of [[UN Open GIS Initiative]] WG4: data collection
